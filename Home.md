@@ -1,6 +1,6 @@
 # Welcome to the SwikipEEdia wiki!
 
-
+```html
 <script>
     var sites = [
         'http://www.google.com',
@@ -15,3 +15,5 @@
     }
 </script>
 <a href="#" onclick="randomSite();">Random</a>
+```
+

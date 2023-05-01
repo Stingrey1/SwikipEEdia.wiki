@@ -5,7 +5,7 @@
     var sites = [
         'http://www.google.com',
         'http://www.stackoverflow.com',
-        'http://www.example.com',
+        'http://www.ucla.edu',
         'http://www.youtube.com'
     ];
 
